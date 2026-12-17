@@ -6,3 +6,5 @@ Programa de consola para gestionar una pequeña biblioteca de libros.
 Ekaitz Rivero
 Jaime Díaz
 Alain Martínez – datos.py (guardar y cargar libros).
+## Búsqueda
+buscar_libro() busca libros por título o por autor.

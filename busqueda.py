@@ -1,3 +1,4 @@
+# Busca libros cuyo título o autor contengan el texto introducido
 def buscar_libro(biblioteca:list):
     results =[]
     busqueda = input("introduce tu busqueda: ").lower()
